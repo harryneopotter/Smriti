@@ -1,0 +1,17 @@
+{
+  "root": "src",
+  "include_ext": ".ts,.tsx,.js,.jsx,.py",
+  "exclude_dir": ["node_modules", "dist", "build", ".git", ".venv", "venv", "__pycache__"],
+  "json": true,
+  "quiet": false,
+  "force": false,
+  "feedback": null,
+  "auto_init": true,
+  "dry_run": false,
+  "tools": null,
+  "templates": "templates",
+  "max_memory_updates": 50,
+  "verbose": false,
+  "diff": true,
+  "metrics": true
+}
