@@ -118,3 +118,7 @@ python smriti_analyze.py --auto-init --templates ./templates
 
 ## License
 MIT
+
+## Origin
+
+Smriti was born from repeated context-copy friction with chat AIs. A small Python tool (`smriti_analyze.py`) that scans the repo, generates a compact `context.md`, and auto-injects it into common tool locations solved the problem. For the full origin story, see `docs/SMRITI_ORIGIN.md`.
